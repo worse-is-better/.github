@@ -1,5 +1,5 @@
 # Worse is Better
 
-Code we don't hate.
+The Moral Code.™
 
 LꞀ
