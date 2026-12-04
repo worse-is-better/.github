@@ -1,9 +1,5 @@
-# Hello World!©®™
+# Worse is Better
 
-YHWH promised to put some apps here.
-
-We're still waiting.
-
-Sincerely,
+Code we don't hate.
 
 LꞀ
