@@ -12,4 +12,3 @@ LꞀ
 - [jwnix](https://github.com/worse-is-better/jwnix) — An educational x86 kernel that boots from BIOS and explores early operating-system development.
 - [noelf](https://github.com/worse-is-better/noelf) — A minimal loader for raw x86 machine code.
 - [rubberhose](https://github.com/worse-is-better/rubberhose) — A source archive of the original Rubberhose deniable disk encryption system.
-- [worse-is-better.github.io](https://github.com/worse-is-better/worse-is-better.github.io) — Source for the [organization’s GitHub Pages site](https://worse-is-better.github.io/).
