@@ -6,7 +6,6 @@ LꞀ
 
 # Repositories
 
-- [.github](https://github.com/worse-is-better/.github) — The Worse is Better public organization profile.
 - [babel](https://github.com/worse-is-better/babel) — A binary designed to speak as many programming languages as possible.
 - [godel](https://github.com/worse-is-better/godel) — Built-ins and a standard library for μ-lang, based on Gödel’s definition of computation.
 - [grug](https://github.com/worse-is-better/grug) — A small Bash tool for running named recipes with aliases and tab completion.
